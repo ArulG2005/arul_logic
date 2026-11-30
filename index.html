@@ -67,13 +67,13 @@
   <style>
     :root {
       --bg: #ffffff; --bg2: #f6f5ff; --card: #ffffff; --line: #e7e5f4;
-      --fg: #17142e; --mu: #5d5a75; --pr: #5b45f0; --prs: #ede9ff; --spark: #ffc94d;
+      --fg: #17142e; --mu: #5d5a75; --pr: #6236ff; --prs: #efe9ff; --pk: #ff4f8b; --spark: #ffd84d;
       --shadow: 0 1px 2px rgba(23,20,46,.04), 0 8px 24px rgba(23,20,46,.06);
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0e0c1d; --bg2: #141127; --card: #17142c; --line: #2a2647;
-        --fg: #f1effa; --mu: #a9a5c4; --pr: #a594ff; --prs: #262051; --spark: #ffc94d;
+        --fg: #f1effa; --mu: #a9a5c4; --pr: #b39bff; --prs: #2a1f55; --pk: #ff7aa8; --spark: #ffd84d;
         --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
       }
     }
@@ -89,6 +89,7 @@
     nav { height: 64px; display: flex; align-items: center; gap: 24px; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .04em; font-size: 17px; }
     .brand svg { width: 34px; height: 34px; border-radius: 10px; }
+    .brand em { font-style: normal; background: linear-gradient(90deg, var(--pr), var(--pk)); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .links { margin-left: auto; display: flex; gap: 24px; font-size: 15px; font-weight: 500; color: var(--mu); }
     .links a:hover { color: var(--fg); }
     .btn { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 999px; font-weight: 600; font-size: 15px; transition: transform .15s ease, opacity .15s ease; }
@@ -104,7 +105,7 @@
     .hero { position: relative; overflow: hidden; padding: 88px 0 72px; text-align: center;
       background: radial-gradient(60% 70% at 20% 0%, color-mix(in srgb, var(--pr) 22%, transparent), transparent 70%),
                   radial-gradient(50% 60% at 90% 100%, rgba(255,122,168,.18), transparent 70%), var(--bg2); }
-    .hero .mark { width: 96px; height: 96px; margin: 0 auto; border-radius: 26px; box-shadow: 0 18px 40px rgba(58,34,201,.35); }
+    .hero .mark { width: 96px; height: 96px; margin: 0 auto; border-radius: 26px; box-shadow: 0 18px 44px rgba(169,59,255,.42); }
     .kicker { margin-top: 28px; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--pr); }
     .kicker b { color: #e0a100; }
     @media (prefers-color-scheme: dark) { .kicker b { color: var(--spark); } }
@@ -179,11 +180,13 @@
   <!-- Reusable brand mark -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <linearGradient id="al-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7B61FF"/><stop offset="1" stop-color="#3A22C9"/></linearGradient>
-      <symbol id="al-mark" viewBox="18 18 72 72">
-        <rect width="108" height="108" fill="url(#al-bg)"/>
-        <path d="M30.9,71 L47,35.3 L61.5,71 L76.8,71" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="47" cy="59.1" r="4.8" fill="#FFC94D"/>
+      <linearGradient id="al-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B3CFF"/><stop offset=".55" stop-color="#A93BFF"/><stop offset="1" stop-color="#FF4F8B"/></linearGradient>
+      <radialGradient id="al-hi" cx=".25" cy=".15" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <symbol id="al-mark" viewBox="0 0 120 120">
+        <rect width="120" height="120" fill="url(#al-bg)"/>
+        <rect width="120" height="120" fill="url(#al-hi)"/>
+        <path d="M28,90 L52,30 L74,86 Q75.5,90 80,90 L94,90" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M52,56 Q53.5,66.5 64,68 Q53.5,69.5 52,80 Q50.5,69.5 40,68 Q50.5,66.5 52,56Z" fill="#FFD84D"/>
       </symbol>
       <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l.1.1L13.8 12v-.2L3.7 1.7l-.1.1zm13.6 13.6-3.4-3.4v-.2l3.4-3.4.1.1 4 2.3c1.1.6 1.1 1.7 0 2.3l-4 2.3h-.1zm-.1.1L13.8 12 3.6 22.2c.4.4 1 .4 1.7.1l11.8-6.8M17.1 8.5 5.3 1.7c-.7-.4-1.3-.3-1.7.1L13.8 12l3.3-3.5z"/></symbol>
     </defs>
@@ -191,7 +194,7 @@
 
   <header>
     <nav class="wrap" aria-label="Main">
-      <a href="#" class="brand" aria-label="ARUL LOGIC home"><svg aria-hidden="true"><use href="#al-mark"/></svg>ARUL LOGIC</a>
+      <a href="#" class="brand" aria-label="ARUL LOGIC home"><svg aria-hidden="true"><use href="#al-mark"/></svg><span>ARUL <em>LOGIC</em></span></a>
       <div class="links"><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></div>
       <a class="btn btn-pr" href="https://play.google.com/store/apps/dev?id=7152012900864371035" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg>Google Play</a>
     </nav>
@@ -209,7 +212,7 @@
           <a class="btn btn-ghost" href="https://play.google.com/store/apps/dev?id=7152012900864371035" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg>Open on Google Play</a>
         </div>
         <div class="stats">
-          <div class="stat"><b>10</b><span>Apps on Google Play</span></div>
+          <div class="stat"><b>11</b><span>Apps on Google Play</span></div>
           <div class="stat"><b>100%</b><span>Native Android</span></div>
           <div class="stat"><b>0</b><span>Data sold</span></div>
         </div>
@@ -359,7 +362,7 @@
     <div class="wrap">
       <div class="foot">
         <div>
-          <a href="#" class="brand"><svg aria-hidden="true"><use href="#al-mark"/></svg>ARUL LOGIC</a>
+          <a href="#" class="brand"><svg aria-hidden="true"><use href="#al-mark"/></svg><span>ARUL <em>LOGIC</em></span></a>
           <p style="margin-top:12px;max-width:340px">Simple, private Android apps for learning, focus, productivity and developers.</p>
         </div>
         <div>
