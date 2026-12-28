@@ -7,7 +7,7 @@ All apps are on Google Play: https://play.google.com/store/apps/dev?id=715201290
 ## Apps
 - [Webnix: Web DevTools Browser](https://arulg2005.github.io/arul_logic/webnix/): an Android browser with full web developer tools (inspect element, JavaScript console, network requests, Core Web Vitals, SEO audits, API mocking). No PC needed. More detail: https://arulg2005.github.io/arul_logic/webnix/llms.txt
 - [Mom Says: Reminder & Focus](https://play.google.com/store/apps/details?id=com.logicfirst.momsays): daily reminders, streaks and a gentle app blocker with a mother's voice, in English, Tamil, Hindi, Telugu, Malayalam and Kannada.
-- [Numerix: Math Challenges](https://play.google.com/store/apps/details?id=com.logicfirst.numerix): fun offline math challenges to train your brain.
+- [Numerix: Mental Math Games](https://play.google.com/store/apps/details?id=com.logicfirst.numerix): five offline math games: a daily number puzzle, 60 second sprints, a target number game, a timed number link game and a 2 player duel on one phone. Friends can race on the same questions with a short code. Privacy: https://arulg2005.github.io/arul_logic/numerix/privacy.html
 - [Agenda: To-Do & Task Manager](https://play.google.com/store/apps/details?id=com.logicfirst.agenda): a fast, distraction-free task manager.
 - [GradeMap: CGPA Calculator](https://play.google.com/store/apps/details?id=com.logicfirst.grademap): SGPA, CGPA and percentage calculator for college students in India, with target planner, attendance and exam dates. Privacy: https://arulg2005.github.io/arul_logic/grademap/privacy.html
 - [ATS Score: Offline Tracker](https://play.google.com/store/apps/details?id=com.logicfirst.atsscore): check how a resume scores with applicant tracking systems.
